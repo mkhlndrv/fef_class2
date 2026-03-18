@@ -1,0 +1,35 @@
+:root {
+  --text-heading: #1a1a2e;
+  --card-bg: #ffffff;
+  --btn-bg: #6c5ce7;
+  --btn-text: #ffffff;
+  --bg: #f0f0f5;
+
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-heading: #f3f4f6;
+    --card-bg: #1e1e2e;
+    --btn-bg: #7c6cf0;
+    --btn-text: #ffffff;
+    --bg: #121220;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+}
