@@ -17,9 +17,9 @@ export function createCounter(
     count.update((n) => (n > min ? n - 1 : n));
   };
 
-  const reset = () => {
+  const clear = () => {
     count.set(initialValue);
   };
 
-  return { count, increment, decrement, reset, isAtMin, isAtMax };
+  return { count, increment, decrement, clear, isAtMin, isAtMax };
 }

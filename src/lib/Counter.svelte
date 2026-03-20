@@ -1,7 +1,7 @@
 <script>
   import { createCounter } from './counterStore.js';
 
-  const { count, increment, decrement, reset, isAtMin, isAtMax } =
+  const { count, increment, decrement, clear, isAtMin, isAtMax } =
     createCounter(0, { min: 0, max: 20 });
 </script>
 
@@ -10,7 +10,7 @@
   <p class="count">{$count}</p>
   <div class="buttons">
     <button onclick={decrement} disabled={$isAtMin}>-</button>
-    <button onclick={reset}>Reset</button>
+    <button onclick={clear}>Clear</button>
     <button onclick={increment} disabled={$isAtMax}>+</button>
   </div>
 </div>
