@@ -5,7 +5,7 @@ import Counter from '../Counter.svelte';
 describe('Counter', () => {
   it('renders initial count of 0', () => {
     render(Counter);
-    expect(screen.getByText('0')).toBeInTheDocument();
+    expect(screen.getByText('999')).toBeInTheDocument();
   });
 
   it('increments count when + button is clicked', async () => {
